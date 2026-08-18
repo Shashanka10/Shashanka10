@@ -62,7 +62,9 @@ src="https://gist.githubusercontent.com/ManulMax/2d20af60d709805c55fd784ca7cba4b
 ###
 
 <div align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=0g581u16o0n1mgkf9r74orqcf&unique={true|1|on|yes}" alt="Spotify recently played"  />
+ <a href="https://open.spotify.com/user/0g581u16o0n1mgkf9r74orqcf">
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=0g581u16o0n1mgkf9r74orqcf&amp;width=550&amp;radius=12&amp;duration=1&amp;footer=wave" alt="Spotify recently played" width="550" />
+</a>
 </div>
 
 ###
