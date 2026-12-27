@@ -1,11 +1,11 @@
-<img src="https://github.com/Shashanka10/Shashanka10/blob/main/bannergit.png" />
-<h1 align="center">Hi there 👋 Namaste! </h1>
+<img src="https://github.com/Shashanka10/Shashanka10/blob/main/github_banner.png" />
+<h1 align="center">Hi there! Namaste 🙏 </h1>
 
 ###
 
-<p align="center">A fullstack developer and a tech enthusiast from Nepal </p>
+<p align="center">Computer Engineering graduate from Nepal, interested in HCI and HRI </p>
 <div align="center" >
-  <p >Want to know more about me? You can visit my portfolio site here 👉 www.luitelshashanka.com.np</p>
+  <p align="center">Want to know more about me? Visit my portfolio 👉 <a href="https://www.luitelshashanka.com.np">luitelshashanka.com.np</a></p>
 </div>
 
 
@@ -46,13 +46,14 @@ src="https://gist.githubusercontent.com/ManulMax/2d20af60d709805c55fd784ca7cba4b
 
 ###
 ###
-###
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,autocad,azure,blender,bootstrap,c,cpp,figma,flutter,git,ai,kali,mongodb,nextjs,nodejs,npm,pr,py,qt,react,sass,sublime,tailwind,ts,vscode,wordpress,)](https://skillicons.dev)" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,nodejs,tailwind,sass,bootstrap,mongodb,c,cpp,py,qt,flutter,git,azure,kali,figma,blender,autocad,ai,pr,wordpress,vscode,sublime,npm&perline=14" alt="Skills" />
 </div>
 
-###
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Shashanka10/Shashanka10/output/fish.svg" width="100%" alt="Jumping fish" />
+</div>
 
 <br clear="both">
 
