@@ -3,12 +3,9 @@
 
 ###
 
-<p align="center">A fullstack developer and a tech enthusiast from Nepal </p> 
-<div align="center">
-  <p>I’m currently working as a Software Engineer in Citytech Pvt.Ltd.</p>
-</div>
+<p align="center">A fullstack developer and a tech enthusiast from Nepal </p>
 <div align="center" >
-  <p >Want to know more about me? You can visit my personal website from here 👉 www.luitelshashanka.com.np</p>
+  <p >Want to know more about me? You can visit my portfolio site here 👉 www.luitelshashanka.com.np</p>
 </div>
 
 
